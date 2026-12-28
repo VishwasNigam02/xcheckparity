@@ -2,6 +2,8 @@
 
 A React app that tells you whether a number is even or odd.
 
+**Live demo:** https://xcheckparity-nu.vercel.app
+
 ## Features
 
 - Checks the number when you click **Check** or press Enter, not while you type.
